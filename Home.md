@@ -1,3 +1,25 @@
+[![Telegram](https://img.shields.io/badge/join-telegram-blue.svg?style=for-the-badge)](https://t.me/+W4rVVa0_VLEzYmI0)
+ [![WhatsApp](https://img.shields.io/badge/join-whatsapp-green.svg?style=for-the-badge)](https://chat.whatsapp.com/FkNC7u83kuy2QRA5sqjBVg) 
+ [![Donate](https://img.shields.io/badge/donate-$-brown.svg?style=for-the-badge)](http://paypal.me/mtpsilva)
+ [![Say Thanks](https://img.shields.io/badge/Say%20Thanks-!-yellow.svg?style=for-the-badge)](https://saythanks.io/to/mtpsilva)
+![](https://img.shields.io/github/last-commit/aeonSolutions/openScienceResearch-Smart-DAQ-Device-able-to-Upload-Live-Experimental-Sensor-Data-to-a-Data-Repo?style=for-the-badge)
+<a href="https://trackgit.com">
+<img src="https://us-central1-trackgit-analytics.cloudfunctions.net/token/ping/liye7a1uorr0k3m6x5fl" alt="trackgit-views" />
+</a>
+![](https://views.whatilearened.today/views/github/aeonSolutions/aeonlabs-open-science-rammed_earth_project.svg)
+[![Open Source Love svg1](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](#)
+[![GitHub Forks](https://img.shields.io/github/forks/aeonSolutions/aeonlabs-open-science-rammed_earth_project.svg?style=social&label=Fork&maxAge=2592000)](https://www.github.com/aeonSolutions/aeonlabs-open-science-rammed_earth_project/fork)
+[![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat&label=Contributions&colorA=red&colorB=black	)](#)
+[<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" data-canonical-src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="30" />](https://www.buymeacoffee.com/migueltomas)
+
+<p align="center">
+   <img src="https://github.com/aeonSolutions/aeonlabs-open-science-rammed_earth_project/blob/main/media/rammed_earth_banner.png" height="300">
+</p>
+
+[Open Science Research Projects](https://github.com/aeonSolutions/Open-Scientific-Research) >>  Rammed Earth Project
+
+<br>
+
 # Welcome to the Rammed Earth Project
 
 Rammed earth, a technique that involves compressing layers of earth within a formwork, has gained attention for its sustainability and durability. The project aims to evaluate the mechanical properties, thermal performance, and carbon footprint of rammed earth structures. By conducting comprehensive tests and simulations, in a search to provide valuable insights into the potential of rammed earth as a viable and eco-friendly building material. This project draws inspiration from previous works on rammed earth construction, such as the studies by Arroyo and Rael (2019) and DeJong et al. (2017), which shed light on the structural behavior and environmental advantages of this ancient yet innovative building technique. ( _see footnote (1)_ )
