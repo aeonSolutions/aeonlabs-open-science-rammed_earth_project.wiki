@@ -60,6 +60,10 @@ The experimental data is hosted at the University of Harvard's data repository, 
 |-------------|:------|
 
 <br>
+
+view it on Youtube, [here](https://www.youtube.com/playlist?list=PLr9bx02o__3XtyL35bpIMXLGiX3V9pwln).
+
+<br>
 <br>
 
 ## Configure and Setup a Data Repository
