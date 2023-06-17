@@ -53,7 +53,7 @@ The experimental data is hosted at the University of Harvard's data repository, 
 
 <br>
 
-## References:
+## References
 Arroyo, M., & Rael, R. (2019). Earth architecture: Fielding your own rammed-earth wall. Science, 363(6433), 340-343.
 
 DeJong, J. T., Gardoni, P., & Thompson, E. M. (2017). Multiscale modeling of sustainability, resilience, and reliability of rammed earth structures. International Journal of Sustainable Built Environment, 6(2), 420-435.
