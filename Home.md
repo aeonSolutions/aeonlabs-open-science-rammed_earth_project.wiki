@@ -61,7 +61,8 @@ The experimental data is hosted at the University of Harvard's data repository, 
 
 <br>
 
-view it on Youtube, [here](https://www.youtube.com/playlist?list=PLr9bx02o__3XtyL35bpIMXLGiX3V9pwln).
+| <img src="https://github.com/aeonSolutions/Open-Scientific-Research/blob/main/media/youtube.png" width="250"> | view it on Youtube, [here](https://www.youtube.com/playlist?list=PLr9bx02o__3XtyL35bpIMXLGiX3V9pwln). |
+|-------------|:------|
 
 <br>
 <br>
