@@ -49,7 +49,7 @@ The experimental data is hosted at the University of Harvard's data repository, 
 
 **Footnotes**
 
-(1) - Automatically generated text with human corrections and adaptations 
+(1) Automatically generated text with human corrections and adaptations 
 
 <br>
 
