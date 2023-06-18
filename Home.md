@@ -48,7 +48,8 @@ I've started preliminary works on my future project in the area of "rammed earth
 ### Activities 
 
 - Fabrication and embedding of sensors
-  - [Experimental Data](https://doi.org/10.7910/DVN/N66KQ1)
+  - [Photo LogBook](https://github.com/aeonSolutions/aeonlabs-open-science-rammed_earth_project)
+  - [Repository with Experimental Data](https://doi.org/10.7910/DVN/N66KQ1)
 
 <br>
 
