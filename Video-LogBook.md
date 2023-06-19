@@ -27,4 +27,4 @@ The specimens were placed on top of a rotating display stand (sold [here](https:
   </a>
 </p>
 
-
+To record the videos (and photos) I've been using my Samsung Tab S4 and the App "[Cinema FV-5 Lite](https://play.google.com/store/apps/details?id=com.flavionet.android.cinema.lite&hl=en&gl=US)". To waste less time on focus the image and also to avoid shaking I use a Bluetooth BLE camera shutter (sold [here](https://s.click.aliexpress.com/e/_DD6GivX) ). 
