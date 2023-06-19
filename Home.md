@@ -54,6 +54,11 @@ I've started preliminary works on my future project in the area of "rammed earth
 
 <br>
 
+## Data Acquisition
+ - [Selected Data logger](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki) 
+
+<br>
+
 ## Experimental Data Repository
 
 The experimental data is hosted at the University of Harvard's data repository, dataverse. More info about it can be found [here](http://www.dataverse.org).
