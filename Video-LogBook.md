@@ -1,1 +1,30 @@
-## Video LogBook
+The video logBook can be found on this project data repository, [here](https://dataverse.harvard.edu/dataverse/AeonLabsRammedEarthProject) and also on my Youtube channel [here](https://www.youtube.com/playlist?list=PLr9bx02o__3XtyL35bpIMXLGiX3V9pwln).
+
+<p align="center">
+   <a href="https://www.youtube.com/playlist?list=PLr9bx02o__3XtyL35bpIMXLGiX3V9pwln">
+    <img src="https://github.com/aeonSolutions/aeonlabs-open-science-rammed_earth_project/blob/main/media/rammed_earth_youtube_playlist.png" width="50%">
+  </a>
+</p>
+
+<br>
+
+### How were made the 360 videos
+
+The 360 videos were made inside a "light box". I've used this one [here](https://s.click.aliexpress.com/e/_De8Oqbx) sold on AliExpress.  
+
+<p align="center">
+   <a href="https://www.youtube.com/playlist?list=PLr9bx02o__3XtyL35bpIMXLGiX3V9pwln">
+    <img src="https://github.com/aeonSolutions/aeonlabs-open-science-rammed_earth_project/blob/main/media/Mini-Vouwen-Lightbox-Fotografie-Foto-Studio-Softbox-2-Lampjes-Zachte-Dozen-S-Achtergrond-Kit-Light-Box.jpg" width="30%">
+  </a>
+</p>
+
+
+The specimens were placed on top of a rotating display stand (sold [here](https://s.click.aliexpress.com/e/_DmTiRBn)) for the recording of the 360 videos. 
+
+<p align="center">
+   <a href="https://www.youtube.com/playlist?list=PLr9bx02o__3XtyL35bpIMXLGiX3V9pwln">
+    <img src="https://github.com/aeonSolutions/aeonlabs-open-science-rammed_earth_project/blob/main/media/rotating%20display%20stand.jpeg" width="20%">
+  </a>
+</p>
+
+
