@@ -4,7 +4,7 @@ The photo logBook can be found on this project data repository, [here](https://d
 
 <p align="center">
    <a href="https://www.youtube.com/playlist?list=PLr9bx02o__3XtyL35bpIMXLGiX3V9pwln">
-    <img src="https://github.com/aeonSolutions/aeonlabs-open-science-rammed_earth_project/raw/main/specimens/photos/preliminary/rammed_earth_carbon_fibers_sensor_testitng.jpg" width="30%">
+    <img src="https://github.com/aeonSolutions/aeonlabs-open-science-rammed_earth_project/raw/main/specimens/photos/preliminary/rammed_earth_carbon_fibers_sensor_testitng.jpg" width="50%">
   </a>
 </p>
 
