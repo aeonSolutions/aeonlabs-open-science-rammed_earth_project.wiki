@@ -49,7 +49,7 @@ I've started preliminary works on my future project in the area of "rammed earth
 
 - Fabrication and embedding of sensors
   - [Video LogBook](https://github.com/aeonSolutions/aeonlabs-open-science-rammed_earth_project/wiki/Video-LogBook)
-  - [Photo LogBook](https://github.com/aeonSolutions/aeonlabs-open-science-rammed_earth_project/tree/main/specimens)
+  - [Photo LogBook](https://github.com/aeonSolutions/aeonlabs-open-science-rammed_earth_project/wiki/Photo-LogBook)
   - [Repository with Experimental Data](https://doi.org/10.7910/DVN/N66KQ1)
 
 <br>
