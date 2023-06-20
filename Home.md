@@ -63,7 +63,7 @@ This allows and enables remote & real-time data visualization on any Excel workb
 <p align="center">
     <img src="https://github.com/aeonSolutions/aeonlabs-open-science-rammed_earth_project/blob/main/specimens/photos/preliminary/smart%20DAQ%20installed/rammed_earth_connected_live_data.jpeg"  width="45%">
   <br>
-  
+   experimental setup with a smart DAQ (datalogger) running and collecting measurements from the specimen
 </p>
 
 <br>
