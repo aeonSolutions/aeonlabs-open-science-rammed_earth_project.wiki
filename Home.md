@@ -55,6 +55,21 @@ I've started preliminary works on my future project in the area of "rammed earth
 <br>
 
 ## Data Acquisition
+
+In the photo below it is possible to see an experimental setup running and collecting measurements from the specimen while are the same time saving and uploading experimental data to a data repository (for now I'll be using a #dataverse) signed with a Unique Fingerprint ID for improved trustworthiness. 
+
+This allows and enables remote & real-time data visualization on any Excel workbook with a JSON data request using power query. Or even better, a Jupiter notebook running on Google #Colab, Microsoft #Azure, Sun Oracle, and even Amazon #AWS for more advanced machine learning mathematics and analysis.
+
+<p align="center">
+    <img src="https://github.com/aeonSolutions/aeonlabs-open-science-rammed_earth_project/blob/main/specimens/photos/preliminary/smart%20DAQ%20installed/rammed_earth_connected_live_data.jpeg"  width="45%">
+  <br>
+  
+</p>
+
+<br>
+
+### Activities 
+
  - [Selected Data logger](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki) 
 
 <br>
