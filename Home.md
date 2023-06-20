@@ -58,7 +58,7 @@ I've started preliminary works on my future project in the area of "rammed earth
 
 In the photo below it is possible to see an experimental setup running and collecting measurements from the specimen while are the same time saving and uploading experimental data to a data repository (for now I'll be using a #dataverse) signed with a Unique Fingerprint ID for improved trustworthiness. 
 
-This allows and enables remote & real-time data visualization on any Excel workbook with a JSON data request using power query. Or even better, a Jupiter notebook running on Google #Colab, Microsoft #Azure, Sun Oracle, and even Amazon #AWS for more advanced machine learning mathematics and analysis.
+This allows and enables remote & real-time data visualization on any Excel workbook with a JSON data request using power query. Or even better, a Jupiter notebook running on [Google #Colab](https://colab.research.google.com/?utm_source=scs-index), [Microsoft #Azure](https://azure.microsoft.com/en-us/free/machine-learning/search/?cdn=disable), [Sun Oracle](https://docs.oracle.com/en/database/oracle/machine-learning/), and even [Amazon #AWS](https://aws.amazon.com/machine-learning/) for more advanced machine learning mathematics and analysis.
 
 <p align="center">
     <img src="https://github.com/aeonSolutions/aeonlabs-open-science-rammed_earth_project/blob/main/specimens/photos/preliminary/smart%20DAQ%20installed/rammed_earth_connected_live_data.jpeg"  width="45%">
