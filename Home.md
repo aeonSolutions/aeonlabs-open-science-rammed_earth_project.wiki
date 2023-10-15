@@ -26,6 +26,10 @@ Rammed earth, a technique that involves compressing layers of earth within a for
 
 <br>
 
+This project is scheduled to resume next month of December, 2023.
+
+<br>
+
 ## Preliminary tests
 
 I've started preliminary works on my future project in the area of "rammed earth" construction. The very first task is to understand embedded sensors into construction materials like this one.
