@@ -15,7 +15,19 @@
    <img src="https://github.com/aeonSolutions/aeonlabs-open-science-rammed_earth_project/blob/main/media/rammed_earth_banner.png" height="300">
 </p>
 
-[Open Science Research Projects](https://github.com/aeonSolutions/Open-Scientific-Research) >>  Rammed Earth Project
+
+**Navigation** | [AeonLabs Main Index](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md)  >> [Open Science Research Projects](https://github.com/aeonSolutions/Open-Scientific-Research) >>  Rammed Earth Project
+
+
+<div align="right">
+   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
+ <a href="">Change language</a> <br>
+Last update 21-09-2024
+</div>
+
+<br>
+
+<div align="justify">
 
 <br>
 
@@ -107,9 +119,11 @@ The experimental data is hosted at the University of Harvard's data repository, 
 <br>
 
 ## References
-Arroyo, M., & Rael, R. (2019). Earth architecture: Fielding your own rammed-earth wall. Science, 363(6433), 340-343.
+Arroyo, M., & Rael, R. (2019). Earth Architecture: Fielding your own rammed-earth wall. Science, 363(6433), 340-343.
 
 DeJong, J. T., Gardoni, P., & Thompson, E. M. (2017). Multiscale modeling of sustainability, resilience, and reliability of rammed earth structures. International Journal of Sustainable Built Environment, 6(2), 420-435.
 
 <br>
 <br>
+
+</div>
