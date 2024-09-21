@@ -21,7 +21,7 @@
 
 <div align="right">
    <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
- <a href="">Change language</a> <br>
+ <a href="https://github-com.translate.goog/aeonSolutions/aeonlabs-open-science-rammed_earth_project/wiki?_x_tr_sl=fr&_x_tr_tl=pt-PT&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
 Last update 21-09-2024
 </div>
 
