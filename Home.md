@@ -20,6 +20,7 @@
 <br>
 
 # Welcome to the Rammed Earth Project
+ℹ️ [Read more about Sustainable Constrution](https://github.com/aeonSolutions/aeonSolutions/blob/main/Rammed_Earth/readme.md) 
 
 Rammed earth, a technique that involves compressing layers of earth within a formwork, has gained attention for its sustainability and durability. The project aims to evaluate the mechanical properties, thermal performance, and carbon footprint of rammed earth structures. By conducting comprehensive tests and simulations, in a search to provide valuable insights into the potential of rammed earth as a viable and eco-friendly building material. This project draws inspiration from previous works on rammed earth construction, such as the studies by Arroyo and Rael (2019) and DeJong et al. (2017), which shed light on the structural behavior and environmental advantages of this ancient yet innovative building technique. ( _see footnote (1)_ )
 
